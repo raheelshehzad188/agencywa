@@ -1,0 +1,34 @@
+:root {
+    --sidebar-bg: #0f766e;
+}
+body { background: #f0fdfa; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+.sidebar {
+    width: 240px;
+    min-height: 100vh;
+    background: var(--sidebar-bg);
+    flex-shrink: 0;
+}
+.sidebar .nav-link {
+    border-radius: .5rem;
+    padding: .65rem .9rem;
+}
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+    background: rgba(255,255,255,.15);
+}
+.card {
+    border: 0;
+    border-radius: .9rem;
+    box-shadow: 0 1px 3px rgba(15,23,42,.08);
+}
+.badge-pending, .badge-qr { background: #f59e0b; }
+.badge-connected { background: #14b8a6; }
+.badge-disconnected { background: #ef4444; }
+.badge-deleted { background: #64748b; }
+
+.qr-ready-toast {
+    cursor: pointer;
+    min-width: 300px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, .18);
+}
+.qr-ready-toast:hover { filter: brightness(1.05); }

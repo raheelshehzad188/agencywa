@@ -1,0 +1,7 @@
+RewriteEngine On
+Options -Indexes
+
+# Protect config
+RewriteRule ^config/ - [F,L]
+RewriteRule ^includes/ - [F,L]
+RewriteRule ^logs/ - [F,L]
